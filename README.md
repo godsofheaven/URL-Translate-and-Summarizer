@@ -1,4 +1,4 @@
-# URL Translator & Audio Converter
+# URL Translator & Summarizer
 
 A Flask-based web application that fetches web content from any URL, translates it using Google's Gemini AI, and converts the translated text to audio using Web Speech Synthesis API.
 
@@ -6,9 +6,7 @@ A Flask-based web application that fetches web content from any URL, translates 
 
 - 🌐 Fetch content from any URL (including Chinese GitHub repos and other foreign language sites)
 - 🤖 AI-powered translation using Google Gemini API
-- 🔊 Text-to-speech conversion using Web Speech Synthesis API
 - 📱 Responsive design that works on desktop and mobile
-- 🎵 Multiple voice options for audio playback
 - 📝 View both original and translated content
 
 ## Prerequisites
@@ -48,8 +46,6 @@ A Flask-based web application that fetches web content from any URL, translates 
 1. Enter any URL in the input field (e.g., a Chinese GitHub repository)
 2. Click "Translate" to fetch and translate the content
 3. View the translated content in the "Translated Content" tab
-4. Use the audio controls to convert the translated text to speech
-5. Select different voices from the dropdown menu
 6. Switch between "Translated Content" and "Original Content" tabs
 
 ## API Keys Setup
@@ -86,17 +82,14 @@ A Flask-based web application that fetches web content from any URL, translates 
 - **AI Translation:** Google Gemini API
 - **Web Scraping:** Firecrawl API
 - **Frontend:** HTML5, CSS3, JavaScript
-- **Audio:** Web Speech Synthesis API
 - **Package Management:** UV
 
 ## Browser Compatibility
 
-- Chrome/Chromium (recommended for best speech synthesis support)
+- Chrome/Chromium
 - Firefox
 - Safari
 - Edge
-
-Note: Web Speech Synthesis API works best in Chrome-based browsers.
 
 ## Troubleshooting
 
@@ -110,11 +103,6 @@ Note: Web Speech Synthesis API works best in Chrome-based browsers.
 2. **"Translation failed"**
    - Verify your Gemini API key is correct
    - Check if you have API quota remaining
-
-3. **Audio not working**
-   - Ensure you're using a supported browser (Chrome recommended)
-   - Check browser permissions for audio
-   - Try selecting a different voice
 
 4. **CORS errors**
    - The app includes CORS support, but some browsers may still show warnings
